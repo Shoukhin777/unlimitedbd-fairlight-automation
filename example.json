@@ -1,0 +1,17 @@
+{
+  "tracks": [
+    {
+      "index": 1,
+      "role": "narration",
+      "gain_db": -2,
+      "peak_dbfs": -4
+    },
+    {
+      "index": 2,
+      "role": "music",
+      "gain_db": -16,
+      "peak_dbfs": -6
+    }
+  ],
+  "peak_ceiling_dbfs": -1
+}

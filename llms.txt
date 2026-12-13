@@ -1,0 +1,18 @@
+# UnlimitedBD Fairlight Automation
+
+> Audit explicit timeline audio-track assignments and produce a verified read-only inventory of Resolve audio tracks and their item counts.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Track roles, intended gain and peak evidence; optional current timeline read-only observation.
+
+Outputs: Track-role and peak headroom checks; audio item counts from Resolve.
+
+Limits: No automatic gain changes, loudness normalization, noise removal or voice isolation. Supplied peak data is not measured LUFS. Audio inventory requires an active Resolve timeline. No production audio changes. Separate FFmpeg quality tool measures audio.
